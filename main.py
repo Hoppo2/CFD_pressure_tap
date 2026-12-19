@@ -1,7 +1,7 @@
 from models import *
 from pressure import *
 
-import pathlib as Path
+from pathlib import Path
 
 import pyvista as pv
 import pandas as pd
